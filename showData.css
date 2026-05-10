@@ -1,0 +1,61 @@
+#card
+{
+ width: 220px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding-bottom: 10px;
+  
+}
+
+#cards {
+  display: flex;
+  flex-wrap: wrap;        /* ✅ wraps to next line */
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  
+
+}
+
+.card img{
+  width: 100%;
+  height: 300px;
+  border-radius: 50px;
+  object-fit: cover; 
+   
+}
+.card button {
+    background-color: #72cf41;
+    border: none;              /* fix */
+    font-size: large;
+    border-radius: 5px;
+    padding: 8px 15px;
+    display: block;
+    margin: 10px auto;         /* center */
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+ text-align: center;
+}
+
+.card p {
+  color: rgb(255, 25, 0);
+  font-weight: bold;
+  text-align: center;
+}
+
+.placeInfo{
+  background-color:#b4e1ee;
+  height: 50px;
+   
+  
+}
+#durationPerCost{
+ font-size: medium;
+}

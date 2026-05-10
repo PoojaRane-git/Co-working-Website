@@ -1,0 +1,12 @@
+.userInfo {
+    background-color: rgb(241, 248, 230);
+    border: 2px;
+    width: 500px;
+    height: 250px;
+    margin: 50px auto;
+    padding: 20px;
+
+
+
+    text-align: center;
+}

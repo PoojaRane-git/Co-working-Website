@@ -1,0 +1,21 @@
+.dashbaord {
+    display: flex;
+    gap: 20px;              /* smaller spacing */
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto;
+    padding: 20px;
+}
+.btn{
+    padding: 30px 10px;
+    width: 40%;
+    height: 20%;
+    cursor: pointer;
+    font-size: medium;
+    background-color: rgb(214, 217, 234);
+    border: none;
+        border-radius: 6px;
+}
+button:hover{
+    background-color: rgb(131, 137, 179);
+}
